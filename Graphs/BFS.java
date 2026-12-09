@@ -4,6 +4,11 @@ import java.util.LinkedList;
 import java.util.Queue;
 import java.util.Set;
 
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
 public class BFS{
 
 private ArrayList<ArrayList<Integer>>  a;
@@ -28,7 +33,11 @@ public void addEdge(int v , int w){
 }
 
 public void breadthFirstSearch(int start){
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
     Queue<Integer> q =new LinkedList<>();
      Set<Integer> visited = new HashSet<>(); // Set to track visited nodes
      visited.add(start);
@@ -48,6 +57,10 @@ public void breadthFirstSearch(int start){
      }
 
 }
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
 
 /*   Queue        
  offer  is usedd to push    i.e, enqueue
@@ -79,4 +92,8 @@ peek()	Retrieves the head of the queue without removing it. Returns null if empt
      
         
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02

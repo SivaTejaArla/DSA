@@ -1,7 +1,11 @@
 package Stack;
+<<<<<<< HEAD
 
 public class Stacklist {
     
+=======
+public class Stacklist {
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
 
     private Node top;
     private int length =0;
@@ -13,7 +17,10 @@ private class Node{
         this.data=data;
     }
 }
+<<<<<<< HEAD
  
+=======
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
 void push(int data){
     Node newNode=new Node(data);
     newNode.next=top;
@@ -29,7 +36,10 @@ void pop(){
     length--;
     System.out.println("Popped : "+result);
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
     public static void main(String args[]){
 Stacklist l=new Stacklist();
 l.push(5);

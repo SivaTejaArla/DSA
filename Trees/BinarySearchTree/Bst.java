@@ -1,8 +1,15 @@
+<<<<<<< HEAD
 
 import java.util.*;
 
 public class Bst {
 
+=======
+import java.util.*;
+
+public class Bst {
+    
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
     static Node root;
 
     static class Node {
@@ -16,6 +23,37 @@ public class Bst {
 
     }
 
+<<<<<<< HEAD
+=======
+static void insertWithVoid(int data){
+        Node newNode = new Node(data);
+        if(root == null ) {
+            root = newNode;
+            return;
+        }
+        Node current = root;
+       while(true){
+           
+           if(data < current.data){
+               if(current.left == null) {
+                   current.left = newNode;
+                   break;
+               }
+               current = current.left;
+           }else{
+               if(current.right == null) {
+                   current.right = newNode;
+                   break;
+               }
+               current = current.right;
+           }
+       }
+       
+       System.out.println("Inserted");
+        
+    }
+    
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
     public static Node insert(Node root, int val) {
 
         if (root == null) {
@@ -77,11 +115,26 @@ public class Bst {
         }
     }
 
+<<<<<<< HEAD
+=======
+     public static void preorder(Node root) {
+
+        if (root == null) {
+            return;
+        }
+        System.out.print(root.data + " ");
+        preorder(root.left);
+        preorder(root.right);
+
+    }
+
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
     public static void postOrder(Node root) {
 
         if (root == null) {
             return;
         }
+<<<<<<< HEAD
         postOrder(root.left);
         postOrder(root.right);
         System.out.print(root.data + " ");
@@ -96,6 +149,12 @@ public class Bst {
         System.out.print(root.data + " ");
         postOrder(root.left);
         postOrder(root.right);
+=======
+       
+        postOrder(root.left);
+        postOrder(root.right);
+         System.out.print(root.data + " ");
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
 
     }
 
@@ -214,4 +273,8 @@ public class Bst {
         System.out.println("Max value in the tree is : " + findMax(root));
 
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02

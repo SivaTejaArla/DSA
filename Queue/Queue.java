@@ -2,7 +2,10 @@ package Queue;
 
 public class Queue {
     
+<<<<<<< HEAD
 
+=======
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
 private Node front;
 private Node rear;
 private class Node{
@@ -37,6 +40,10 @@ void dequeue(){
     System.out.println("Popped : " +result);
     
 }
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
     public static void main(String[] args) {
         Queue l=new Queue();
         l.Enqueue(1);

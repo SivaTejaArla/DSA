@@ -10,6 +10,10 @@ public class Circularlinkedlist {
         int data;
         Node next;
 
+<<<<<<< HEAD
+=======
+        
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
         public Node(int data) {
             this.data = data;
         }
@@ -61,6 +65,10 @@ public boolean isEmpty(){
         }
         length++;
     }
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 47f454596e0992de08f9891991f1aeadb0219d02
     void removeFirst(){
         if(isEmpty()){
             System.out.println("Empty list");
