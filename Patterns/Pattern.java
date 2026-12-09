@@ -13,6 +13,8 @@ patterns are mostly nested loops only
 
 
 
+
+
 */
 
 
